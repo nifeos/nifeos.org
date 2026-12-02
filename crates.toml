@@ -10,10 +10,6 @@
 repository = "nifeos/address_space_layout"
 commit = "840ddb7575c50b563ed167ce368f8de904c43338"
 
-[block_roster_contract]
-repository = "nifeos/block_roster_contract"
-commit = "b239a54646edaa4f0b4cb34222a612e3763a4aea"
-
 [boot_ladder]
 repository = "nifeos/boot_ladder"
 commit = "6f2dfda3957d047caae88ac7e35cc4b3d0dea714"
@@ -62,10 +58,6 @@ commit = "794ca566108a421a6642b8f91ab04f7af283634f"
 repository = "nifeos/entropy_contract"
 commit = "5c9f8eb67ce54304b960fdee42a0063f34a9a425"
 
-[environment_contract]
-repository = "nifeos/environment_contract"
-commit = "4778d5937460ef1e43e39113721422dd573a3306"
-
 [extensible_host_controller_interface]
 repository = "nifeos/extensible_host_controller_interface"
 commit = "5bc4cf95f74809a3683a84969caccae5b9223acc"
@@ -108,7 +100,7 @@ commit = "b43cb319b1cf57b8e38680d090348f347408ffa2"
 
 [moho_abi]
 repository = "nifeos/moho_abi"
-commit = "c8d556ec5ca7e567df529368c7dd24943423ab74"
+commit = "e56babcb755c06e9e4eebcfa202ed1be2fc6d015"
 
 [non_volatile_memory_express]
 repository = "nifeos/non_volatile_memory_express"
