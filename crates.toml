@@ -18,10 +18,6 @@ commit = "519cedbf292d1134af2c1efae6047e969beb8ed8"
 repository = "nifeos/capability_table"
 commit = "20e2deb08b8bf137a82066570d590bd440beef3c"
 
-[counter_frequency_contract]
-repository = "nifeos/counter_frequency_contract"
-commit = "7e7bc1bf9b9e25608a650af1fff36b9dc15585bd"
-
 [designware_ethernet]
 repository = "nifeos/designware_ethernet"
 commit = "f40ee9059bc8915af445c3d61b12ea183908f522"
@@ -41,10 +37,6 @@ commit = "c809deba894f1e6a07c60ca49d9fd2ef04d3425b"
 [e1000e]
 repository = "nifeos/e1000e"
 commit = "794ca566108a421a6642b8f91ab04f7af283634f"
-
-[entropy_contract]
-repository = "nifeos/entropy_contract"
-commit = "5c9f8eb67ce54304b960fdee42a0063f34a9a425"
 
 [extensible_host_controller_interface]
 repository = "nifeos/extensible_host_controller_interface"
