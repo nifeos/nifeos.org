@@ -54,10 +54,6 @@ commit = "7577a7d0df339107f75747c3681f5990f116cf61"
 repository = "nifeos/generational_table"
 commit = "832836094b1170f0f07275bb2adbb889d949ccc5"
 
-[grant_contract]
-repository = "nifeos/grant_contract"
-commit = "d4e9ca29d51bc71d678aadaa00411eba953202b3"
-
 [interfaces_note]
 repository = "nifeos/interfaces_note"
 commit = "1a750403d99cce578e60985cfe810425843f4417"
@@ -76,15 +72,11 @@ commit = "b43cb319b1cf57b8e38680d090348f347408ffa2"
 
 [moho_abi]
 repository = "nifeos/moho_abi"
-commit = "e56babcb755c06e9e4eebcfa202ed1be2fc6d015"
+commit = "a9096de440c4c06da9fe4938c22f00742bef3269"
 
 [non_volatile_memory_express]
 repository = "nifeos/non_volatile_memory_express"
 commit = "3d9080a5f39f2d01df7b914585eed50384492309"
-
-[program_argument_contract]
-repository = "nifeos/program_argument_contract"
-commit = "764e0e55a238252391b1c06135e228ef6b9436c8"
 
 [rsext4]
 repository = "nifeos/rsext4"
