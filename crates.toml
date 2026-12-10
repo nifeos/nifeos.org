@@ -46,17 +46,9 @@ commit = "5bc4cf95f74809a3683a84969caccae5b9223acc"
 repository = "nifeos/file_allocation_table"
 commit = "faaf13f79a19ca56954ebbb2176485152a5c6c9f"
 
-[file_system_contract]
-repository = "nifeos/file_system_contract"
-commit = "7577a7d0df339107f75747c3681f5990f116cf61"
-
 [generational_table]
 repository = "nifeos/generational_table"
 commit = "832836094b1170f0f07275bb2adbb889d949ccc5"
-
-[interfaces_note]
-repository = "nifeos/interfaces_note"
-commit = "1a750403d99cce578e60985cfe810425843f4417"
 
 [intrusive_queue]
 repository = "nifeos/intrusive_queue"
@@ -81,10 +73,6 @@ commit = "3d9080a5f39f2d01df7b914585eed50384492309"
 [rsext4]
 repository = "nifeos/rsext4"
 commit = "33cb5ed9ab1ef6538e831c0c068010a305a0fb58"
-
-[terminal_contract]
-repository = "nifeos/terminal_contract"
-commit = "4464f9014e9bbfe6339ca5f2bc459d16b4896938"
 
 [universal_serial_bus]
 repository = "nifeos/universal_serial_bus"
