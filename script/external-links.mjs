@@ -51,6 +51,14 @@ const NOT_REQUESTED = new Map([
     "https://doi.org/10.1145/285237.285292",
     "redirects to dl.acm.org, which answers a script 403 (ACM's bot challenge); the DOI resolves in a browser",
   ],
+  [
+    "https://manpages.ubuntu.com/manpages/noble/man1/add-apt-repository.1.html",
+    "times out (ETIMEDOUT) from a hosted runner; 200 elsewhere, and loads in a browser",
+  ],
+  [
+    "https://raw.githubusercontent.com/torvalds/linux/master/fs/smb/server/smb2pdu.c",
+    "429 to a hosted runner, which shares an address with many others; 200 elsewhere",
+  ],
   ["https://forums.raspberrypi.com/viewtopic.php?t=371974", "Cloudflare challenge (403) to any script; loads in a browser"],
   ["https://uefi.org/specs/UEFI/2.10/03_Boot_Manager.html", "403 to a hosted runner; 200 elsewhere, and loads in a browser"],
   ["https://wiki.osdev.org", "Cloudflare challenge (403) to any script; loads in a browser"],
