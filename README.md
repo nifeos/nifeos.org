@@ -100,11 +100,11 @@ It writes `target/build/external-links.md` and `external-links.json`, and files 
 
 ## Dependencies
 
-Node is pinned in `.node-version`, with the tarball's digest in `.node-sha256`. The npm packages
-are Eleventy, Pagefind and markdown-it-anchor, pinned at exact versions in `package-lock.json`.
-They are CI-only dependencies under the ruling of 2026-11-04 (UTC): the lockfile is committed, they
-install with `npm ci --ignore-scripts`, each version is at least two weeks old when pinned, and a
-bump is an ordinary pull request. Any other npm package is a dependency decision for the
+Node is pinned in `.node-version`, with the tarball's digest in `.node-sha256`. The npm packages are
+Eleventy, Pagefind and markdown-it-anchor, pinned at exact versions in `package-lock.json`. They are
+CI-only dependencies under the ruling of 2026-11-04 (UTC): the lockfile is committed, they install
+with `npm ci --ignore-scripts`, each version is at least 7 days old when pinned, except a security
+fix, and a bump is an ordinary pull request. Any other npm package is a dependency decision for the
 maintainers, not a convenience.
 
 ## Deploying
