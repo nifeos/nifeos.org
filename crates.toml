@@ -6,10 +6,6 @@
 # /crates/<crate>/. A crate is listed once it has its own public repository. A pin bump is an
 # ordinary pull request.
 
-[address_space_layout]
-repository = "nifeos/address_space_layout"
-commit = "840ddb7575c50b563ed167ce368f8de904c43338"
-
 [byte_glob]
 repository = "nifeos/byte_glob"
 commit = "519cedbf292d1134af2c1efae6047e969beb8ed8"
