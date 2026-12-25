@@ -12,7 +12,9 @@
 # build and never deploy. The record pin lives in basalt, so when it moves nothing is pushed here;
 # the daily schedule rebuilds at basalt's newest pin and the live site follows within a day. Only
 # the deploy job holds `pages: write` and `id-token: write`, and its concurrency group lets one
-# deploy finish before the next starts.
+# deploy finish before the next starts. When daily rebuilds stop or keep failing,
+# .github/workflows/site-freshness.yml in nifeos/record reports it from outside this repository: it
+# opens an issue there once the live site is more than two days old.
 #
 # The build job's name is the status check the ruleset on main requires, so renaming it is a
 # ruleset change too.
@@ -25,7 +27,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 8 * * *"
+    - cron: "41 8 * * *"
   workflow_dispatch:
     inputs:
       record:

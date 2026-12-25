@@ -2,7 +2,7 @@ name: schedule stale pull requests
 
 on:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '37 * * * *'
   workflow_dispatch:
 
 permissions: {}

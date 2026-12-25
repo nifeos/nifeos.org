@@ -16,7 +16,7 @@ name: external links
 
 on:
   schedule:
-    - cron: "23 9 * * 1"
+    - cron: "53 9 * * 1"
   workflow_dispatch:
 
 permissions:
