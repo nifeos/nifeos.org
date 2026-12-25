@@ -27,10 +27,10 @@
 #     script/site --record ../record           # a local checkout of the record, at its HEAD
 #     script/site --install                    # reinstall the packages with `npm ci` first
 #
-# Node is pinned in .node-version and the packages in package-lock.json at exact versions.
-# Eleventy, Pagefind and markdown-it-anchor are CI-only dependencies (ruled 2026-11-04 UTC): the
-# lockfile is committed, they install with `npm ci --ignore-scripts`, each version is at least two
-# weeks old when pinned, and a bump is an ordinary pull request. Any Node on PATH runs it; a
+# Node is pinned in .node-version and the packages in package-lock.json at exact versions. Eleventy,
+# Pagefind and markdown-it-anchor are CI-only dependencies (ruled 2026-11-04 UTC): the lockfile is
+# committed, they install with `npm ci --ignore-scripts`, each version is at least 7 days old when
+# pinned, except a security fix, and a bump is an ordinary pull request. Any Node on PATH runs it; a
 # version other than the pin gets a warning, not a refusal.
 #
 # EXAMPLES
