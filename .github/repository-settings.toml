@@ -1,0 +1,5 @@
+profile = "not-rust"
+description = "The website at nifeos.org, built from the design record."
+[[actions_allowed]]
+pattern = "nifeos/agent_workflow/.github/workflows/*@*"
+reason = "the repository calls one reusable workflow of nifeos/agent_workflow"
